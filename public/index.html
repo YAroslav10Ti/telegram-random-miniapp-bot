@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Генератор Случайных Чисел</title>
+    
+    <!-- Подключаем Telegram SDK -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    
+    <!-- Подключаем наши стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Главный контейнер -->
+    <div class="container">
+        
+        <!-- Шапка приложения -->
+        <header>
+            <h1> Генератор Случайных Чисел</h1>
+            <p>Нажми кнопку чтобы получить случайное число!</p>
+        </header>
+        
+        <!-- Основное содержимое -->
+        <main>
+            <!-- Кнопка генерации -->
+            <button id="generate-btn" class="primary-button">
+                 Сгенерировать число
+            </button>
+            
+            <!-- Область для результата -->
+            <div id="result" class="result-area">
+                Число появится здесь...
+            </div>
+            
+            <!-- Информация о пользователе -->
+            <div id="user-info" class="user-info">
+                Загрузка информации...
+            </div>
+        </main>
+    </div>
+    
+    <!-- Подключаем наш JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
